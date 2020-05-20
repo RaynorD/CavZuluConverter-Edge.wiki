@@ -1,1 +1,1 @@
-No user data is collected, stored, or transmitted.
+No personal data is collected, stored, or transmitted.
